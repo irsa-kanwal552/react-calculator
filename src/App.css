@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+  margin: 0px;
+}
+form h1{
+  display: flex;
+  justify-content: center;
+  font-size:70px;
+  color: rgb(10, 52, 38);
+}
+
+.container{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(181, 244, 227);
+
+}
+.calculator{
+  padding: 20px;
+  border-radius: 10px;
+  background-color: white;
+}
+form input{
+  border: none;
+  outline: 0;
+  width: 100px;
+  height: 80px;
+  font-size: 26px;
+  background-color: rgb(52, 94, 80);
+  margin: 2px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+form input[type = "button"]:hover{
+  background-color: rgb(26, 233, 164);
+}
+form .display{
+  display: flex;
+  justify-content: flex-end;
+  margin: 5px 0px 15px 0px;
+}
+form .display input{
+ text-align: right;
+ flex: 1;
+ font-size: 40px;
+ padding: 5px;
+ background-color: rgb(90, 90, 90);
+}
+form input.equal{
+  width: 200px;
+}
